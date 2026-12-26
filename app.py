@@ -109,7 +109,7 @@ def roadmap(gaps, weeks, hours):
     return buckets,unscheduled
 
 @app.get('/')
-def home(): return render_template('index.html',roles=list(ROLE_DEFAULTS))
+def home(): return render_template('home.html',roles=list(ROLE_DEFAULTS))
 
 @app.post('/analyze')
 def analyze():
