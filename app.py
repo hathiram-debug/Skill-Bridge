@@ -5,12 +5,6 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return render_template("index.html")
- from flask import Flask, render_template, request, jsonify
-import re
-import fitz
-
-app = Flask(__name__)
-app.config['MAX_CONTENT_LENGTH'] = 5 * 1024 * 1024
 
 SKILLS = {
  'Python': ['python'], 'Java': ['java'], 'C': ['c programming','language c'],
